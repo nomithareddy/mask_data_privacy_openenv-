@@ -8,10 +8,10 @@ import re
 from typing import Any, Dict, List, Optional, Tuple
 from uuid import uuid4
 
-from actions import MaskGuardActionType
-from evaluator import MaskGuardEvaluator
-from policy_modes import get_policy_mode
-from rewards import calculate_raw_reward, normalize_reward
+from .actions import MaskGuardActionType
+from .evaluator import MaskGuardEvaluator
+from .policy_modes import get_policy_mode
+from .rewards import calculate_raw_reward, normalize_reward
 
 
 DEFAULT_TEXT = "My email is john@gmail.com and my phone number is 9876543210."

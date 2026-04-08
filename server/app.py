@@ -19,12 +19,8 @@ except Exception as e:
         "openenv is required. Install dependencies with 'uv sync'"
     ) from e
 
-try:
-    from ..models import MaskguardOpenenvAction, MaskguardOpenenvObservation
-    from .maskguard_openenv_environment import MaskguardOpenenvEnvironment
-except ImportError:
-    from models import MaskguardOpenenvAction, MaskguardOpenenvObservation
-    from server.maskguard_openenv_environment import MaskguardOpenenvEnvironment
+from ..models import MaskguardOpenenvAction, MaskguardOpenenvObservation
+from .maskguard_openenv_environment import MaskguardOpenenvEnvironment
 
 app = create_app(
     MaskguardOpenenvEnvironment,

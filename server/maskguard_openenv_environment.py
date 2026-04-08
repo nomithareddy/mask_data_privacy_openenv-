@@ -10,10 +10,7 @@ Maskguard Openenv Environment Implementation.
 A task-specific RL environment for policy-aware PII masking.
 """
 
-from uuid import uuid4
-
-from openenv.core.env_server.interfaces import Environment
-from openenv.core.env_server.types import State
+from ..env import MaskGuardEnv
 
 try:
     from ..env import MaskGuardEnv
